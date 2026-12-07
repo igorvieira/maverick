@@ -1,0 +1,7 @@
+<svg style="background:#fff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" role="img" aria-label="Flow: task, plan, approval, implement, review with fix loop, QA, PR" font-family="-apple-system,Segoe UI,sans-serif" font-size="13">
+<g fill="#f6f8fa" stroke="#d1d9e0">
+<rect x="0" y="40" width="110" height="44" rx="8"/><rect x="140" y="40" width="110" height="44" rx="8"/><rect x="300" y="40" width="120" height="44" rx="8" fill="#ddf4ff" stroke="#54aeff"/><rect x="450" y="40" width="110" height="44" rx="8"/><rect x="590" y="40" width="110" height="44" rx="8"/><rect x="730" y="40" width="160" height="44" rx="8" fill="#dafbe1" stroke="#4ac26b"/></g>
+<g fill="#1f2328" text-anchor="middle"><text x="55" y="67">Ticket / task</text><text x="195" y="67">Plan + red team</text><text x="360" y="67" font-weight="600">You approve</text><text x="505" y="67">Implement</text><text x="645" y="67">Review + QA</text><text x="810" y="67" font-weight="600">Pull request</text></g>
+<g stroke="#8c959f" fill="none"><path d="M112 62h26M252 62h46M422 62h26M562 62h26M702 62h26"/><path d="M645 38 C645 22 505 22 505 38" stroke-dasharray="4 3"/></g>
+<text x="575" y="14" fill="#59636e" text-anchor="middle" font-size="12">fix loop, max 3</text>
+</svg>

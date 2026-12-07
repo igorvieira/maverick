@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="Maverick: ticket in, reviewed pull request out">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient></defs>
+<rect width="960" height="300" fill="url(#g)"/>
+<g stroke="#30363d" stroke-width="1">
+<path d="M0 60H960M0 120H960M0 180H960M0 240H960" opacity=".5"/></g>
+<text x="56" y="112" fill="#f0f6fc" font-family="ui-monospace,Menlo,monospace" font-size="56" font-weight="700" letter-spacing="-1">maverick</text>
+<text x="56" y="154" fill="#9198a1" font-family="-apple-system,Segoe UI,sans-serif" font-size="22">Ticket in, reviewed pull request out.</text>
+<text x="56" y="186" fill="#9198a1" font-family="-apple-system,Segoe UI,sans-serif" font-size="15">For Claude Code, Codex — and the bots that drive them.</text>
+<g font-family="ui-monospace,Menlo,monospace" font-size="13">
+<rect x="56" y="214" width="96" height="30" rx="15" fill="#1f6feb"/><text x="104" y="234" fill="#fff" text-anchor="middle">plan</text>
+<text x="160" y="234" fill="#3d444d">→</text>
+<rect x="178" y="214" width="96" height="30" rx="15" fill="#fd8c73"/><text x="226" y="234" fill="#0d1117" text-anchor="middle">you: ok</text>
+<text x="282" y="234" fill="#3d444d">→</text>
+<rect x="300" y="214" width="110" height="30" rx="15" fill="none" stroke="#3d444d"/><text x="355" y="234" fill="#d1d7e0" text-anchor="middle">implement</text>
+<text x="418" y="234" fill="#3d444d">→</text>
+<rect x="436" y="214" width="90" height="30" rx="15" fill="none" stroke="#3d444d"/><text x="481" y="234" fill="#d1d7e0" text-anchor="middle">review</text>
+<text x="534" y="234" fill="#3d444d">→</text>
+<rect x="552" y="214" width="62" height="30" rx="15" fill="none" stroke="#3d444d"/><text x="583" y="234" fill="#d1d7e0" text-anchor="middle">qa</text>
+<text x="622" y="234" fill="#3d444d">→</text>
+<rect x="640" y="214" width="96" height="30" rx="15" fill="#238636"/><text x="688" y="234" fill="#fff" text-anchor="middle">PR #42</text>
+</g>
+<g transform="translate(780 70)" font-family="ui-monospace,Menlo,monospace" font-size="12">
+<rect width="140" height="110" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="14" y="26" fill="#9198a1">$ /maverick</text>
+<text x="14" y="48" fill="#3fb950">✓ plan</text><text x="14" y="66" fill="#3fb950">✓ 3/3 reviewers</text><text x="14" y="84" fill="#3fb950">✓ tests</text><text x="14" y="102" fill="#f0f6fc">→ PR opened</text>
+</g>
+</svg>

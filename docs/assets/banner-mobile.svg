@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Maverick: ticket in, reviewed pull request out">
+<rect width="400" height="260" fill="#0d1117"/>
+<text x="28" y="74" fill="#f0f6fc" font-family="ui-monospace,Menlo,monospace" font-size="44" font-weight="700">maverick</text>
+<text x="28" y="112" fill="#9198a1" font-family="-apple-system,Segoe UI,sans-serif" font-size="19">Ticket in, reviewed</text>
+<text x="28" y="136" fill="#9198a1" font-family="-apple-system,Segoe UI,sans-serif" font-size="19">pull request out.</text>
+<g font-family="ui-monospace,Menlo,monospace" font-size="14">
+<rect x="28" y="168" width="70" height="30" rx="15" fill="#1f6feb"/><text x="63" y="188" fill="#fff" text-anchor="middle">plan</text>
+<rect x="108" y="168" width="84" height="30" rx="15" fill="#fd8c73"/><text x="150" y="188" fill="#0d1117" text-anchor="middle">you: ok</text>
+<text x="202" y="188" fill="#9198a1">…</text>
+<rect x="226" y="168" width="84" height="30" rx="15" fill="#238636"/><text x="268" y="188" fill="#fff" text-anchor="middle">PR #42</text></g>
+<text x="28" y="230" fill="#6e7681" font-family="-apple-system,Segoe UI,sans-serif" font-size="13">Claude Code · Codex · and the bots that drive them</text>
+</svg>
