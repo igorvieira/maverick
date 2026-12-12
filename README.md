@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/assets/banner-mobile.svg">
-    <img src="docs/assets/banner.svg" alt="Maverick: ticket in, reviewed pull request out" width="100%">
+    <img src="docs/assets/banner.svg" alt="Maverick: ticket in, reviewed pull request out, and watched after" width="100%">
   </picture>
 </h1>
 
